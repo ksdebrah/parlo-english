@@ -1,0 +1,138 @@
+{
+  "week": 3,
+  "title": "Numbers, time and days",
+  "emoji": "🕐",
+  "intro": "Count to 100, tell the time and learn the days of the week.",
+  "lessons": [
+    {
+      "id": "w3-l1",
+      "level": "A1",
+      "emoji": "🔢",
+      "title": "Numbers 1 to 100",
+      "intro": "Count with me! Tap 🔊 and say each number.",
+      "phrases": [
+        { "en": "One, two, three, four, five.", "note": "1, 2, 3, 4, 5" },
+        { "en": "Six, seven, eight, nine, ten.", "note": "6, 7, 8, 9, 10" },
+        { "en": "Eleven, twelve, thirteen, fourteen, fifteen.", "note": "11, 12, 13, 14, 15" },
+        { "en": "Twenty, thirty, forty, fifty.", "note": "20, 30, 40, 50" },
+        { "en": "Sixty, seventy, eighty, ninety, one hundred.", "note": "60, 70, 80, 90, 100" },
+        { "en": "Twenty-one, twenty-two, twenty-three.", "note": "21, 22, 23" },
+        { "en": "How old is Tom? He's forty.", "note": "Age: \"He's forty\" = he is 40 years old." },
+        { "en": "It's twelve pounds.", "note": "£12" }
+      ],
+      "tip": "Listen carefully: thirTEEN (13) and THIRty (30) sound similar. Fourteen = 14, forty = 40."
+    },
+    {
+      "id": "w3-l2",
+      "level": "A1",
+      "emoji": "🕐",
+      "title": "What time is it?",
+      "intro": "Ask and say the time.",
+      "phrases": [
+        { "en": "What time is it?", "note": "Ask the time." },
+        { "en": "It's two o'clock.", "note": "2:00. o'clock = exactly on the hour." },
+        { "en": "It's half past two.", "note": "2:30. half past = 30 minutes after." },
+        { "en": "It's seven o'clock in the morning.", "note": "7:00 am." },
+        { "en": "It's nine o'clock at night.", "note": "9:00 pm." },
+        { "en": "See you at six.", "note": "We meet at 6:00." },
+        { "en": "Sorry, I'm late!", "note": "You are not on time." },
+        { "en": "It's early.", "note": "Before the usual time." }
+      ],
+      "dialogue": [
+        { "who": "Sam", "line": "Excuse me. What time is it?" },
+        { "who": "Anna", "line": "It's half past eight." },
+        { "who": "Sam", "line": "Oh no! I'm late!" },
+        { "who": "Anna", "line": "Late for what?" },
+        { "who": "Sam", "line": "For work. It starts at eight o'clock." },
+        { "who": "Anna", "line": "Go, go! Have a nice day!" }
+      ],
+      "tip": "In the UK people often say the time with \"o'clock\" and \"half past\". Easy!"
+    },
+    {
+      "id": "w3-l3",
+      "level": "A1",
+      "emoji": "📅",
+      "title": "Days of the week",
+      "intro": "Seven days: say them, and make plans.",
+      "phrases": [
+        { "en": "Monday, Tuesday, Wednesday.", "note": "Wednesday sounds like \"Wenz-day\"." },
+        { "en": "Thursday, Friday.", "note": "The end of the work week." },
+        { "en": "Saturday and Sunday are the weekend.", "note": "Many people don't work at the weekend." },
+        { "en": "What day is it today?", "note": "Ask the day." },
+        { "en": "It's Friday.", "note": "The answer." },
+        { "en": "See you on Monday!", "note": "Use \"on\" with days." },
+        { "en": "See you tomorrow!", "note": "tomorrow = the day after today." },
+        { "en": "Have a nice weekend!", "note": "Say this on Friday." }
+      ],
+      "tip": "Days start with a capital letter: Monday, not monday."
+    }
+  ],
+  "cards": [
+    { "id": "w3-c01", "emoji": "1️⃣", "word": "one", "meaning": "The number 1.", "example": "I have one brother." },
+    { "id": "w3-c02", "emoji": "2️⃣", "word": "two", "meaning": "The number 2.", "example": "Two coffees, please." },
+    { "id": "w3-c03", "emoji": "3️⃣", "word": "three", "meaning": "The number 3.", "example": "It's three o'clock." },
+    { "id": "w3-c04", "emoji": "4️⃣", "word": "four", "meaning": "The number 4.", "example": "Tom has four children." },
+    { "id": "w3-c05", "emoji": "5️⃣", "word": "five", "meaning": "The number 5.", "example": "I work five days a week." },
+    { "id": "w3-c06", "emoji": "6️⃣", "word": "six", "meaning": "The number 6.", "example": "See you at six." },
+    { "id": "w3-c07", "emoji": "7️⃣", "word": "seven", "meaning": "The number 7.", "example": "A week has seven days." },
+    { "id": "w3-c08", "emoji": "8️⃣", "word": "eight", "meaning": "The number 8.", "example": "It's eight o'clock." },
+    { "id": "w3-c09", "emoji": "9️⃣", "word": "nine", "meaning": "The number 9.", "example": "The shop opens at nine." },
+    { "id": "w3-c10", "emoji": "🔟", "word": "ten", "meaning": "The number 10.", "example": "Ten pounds, please." },
+    { "id": "w3-c11", "emoji": "🔢", "word": "number", "meaning": "1, 2, 3… are numbers.", "example": "What's the bus number?" },
+    { "id": "w3-c12", "emoji": "🕐", "word": "clock", "meaning": "It shows the time. It is on the wall.", "example": "Look at the clock!" },
+    { "id": "w3-c13", "emoji": "⌚", "word": "watch", "meaning": "A small clock. You wear it on your arm.", "example": "Sam has a new watch." },
+    { "id": "w3-c14", "emoji": "⏰", "word": "time", "meaning": "Hours and minutes. 9:30 is a time.", "example": "What time is it?" },
+    { "id": "w3-c15", "emoji": "☀️", "word": "day", "meaning": "24 hours. Monday is a day.", "example": "Have a nice day!" },
+    { "id": "w3-c16", "emoji": "🗓️", "word": "week", "meaning": "Seven days, Monday to Sunday.", "example": "See you next week!" },
+    { "id": "w3-c17", "emoji": "📅", "word": "today", "meaning": "This day. Now.", "example": "Today is Monday." },
+    { "id": "w3-c18", "emoji": "🌅", "word": "tomorrow", "meaning": "The day after today.", "example": "See you tomorrow!" },
+    { "id": "w3-c19", "emoji": "🎉", "word": "weekend", "meaning": "Saturday and Sunday.", "example": "I don't work at the weekend." },
+    { "id": "w3-c20", "emoji": "🏃", "word": "late", "meaning": "After the right time. Not on time.", "example": "Sorry, I'm late!" }
+  ],
+  "quiz": [
+    { "q": "Listen. Tap the picture.", "say": "seven", "options": ["1️⃣", "7️⃣", "4️⃣"], "answer": 1, "explain": "7️⃣ seven" },
+    { "q": "Listen. Tap the clock.", "say": "It's three o'clock", "options": ["🕘", "🕐", "🕒"], "answer": 2, "explain": "🕒 three o'clock = 3:00" },
+    { "q": "Listen. What number do you hear?", "say": "twenty", "options": ["12", "20", "2"], "answer": 1, "explain": "twenty = 20. twelve = 12." },
+    { "q": "What ___ is it? It's two o'clock.", "options": ["day", "time", "clock"], "answer": 1, "explain": "\"What time is it?\" asks the time." },
+    { "q": "2:30. It's…", "options": ["half past two", "two o'clock", "half past three"], "answer": 0, "explain": "2:30 = half past two." },
+    { "q": "Saturday and Sunday are the…", "options": ["week", "weekend", "morning"], "answer": 1, "explain": "The weekend = Saturday and Sunday." },
+    { "q": "Today is Monday. Tomorrow is…", "options": ["Sunday", "Friday", "Tuesday"], "answer": 2, "explain": "Monday, then Tuesday." },
+    { "q": "Your class is at 9:00. You come at 9:15. You say:", "options": ["Sorry, I'm late!", "Good night!", "Have a nice weekend!"], "answer": 0, "explain": "You are late. Say sorry." }
+  ],
+  "speak": [
+    { "id": "w3-s1", "text": "One, two, three, four, five." },
+    { "id": "w3-s2", "text": "What time is it?" },
+    { "id": "w3-s3", "text": "It's two o'clock." },
+    { "id": "w3-s4", "text": "It's half past seven." },
+    { "id": "w3-s5", "text": "Sorry, I'm late!" },
+    { "id": "w3-s6", "text": "Today is Friday." },
+    { "id": "w3-s7", "text": "See you on Monday!" },
+    { "id": "w3-s8", "text": "Have a nice weekend!" }
+  ],
+  "questions": [
+    {
+      "id": "w3-q1",
+      "context": "The time",
+      "q": "Excuse me. What time is it?",
+      "tips": ["Look at a clock.", "Use \"It's … o'clock\" or \"It's half past …\""],
+      "model": "It's half past ten.",
+      "useful": ["It's … o'clock.", "It's half past …"]
+    },
+    {
+      "id": "w3-q2",
+      "context": "Days",
+      "q": "What day is it today?",
+      "tips": ["Say the day.", "Start with \"It's…\" or \"Today is…\""],
+      "model": "Today is Tuesday. Tomorrow is Wednesday.",
+      "useful": ["It's…", "Today is…", "Tomorrow is…"]
+    },
+    {
+      "id": "w3-q3",
+      "context": "Making plans",
+      "q": "Anna asks: \"When can we meet?\" Say a day and a time.",
+      "tips": ["Use \"on\" + day.", "Use \"at\" + time."],
+      "model": "Can we meet on Saturday at two o'clock?",
+      "useful": ["on Saturday", "at two o'clock", "See you then!"]
+    }
+  ]
+}

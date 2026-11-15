@@ -48,3 +48,6 @@ progress. Update the "Progress log" section every week.
 ## Progress log
 
 - 2026-11-09: Weeks 1 and 2 published. App launched.
+- 2026-11-15: No real progress reports yet (only King's test rows), so followed the roadmap.
+  Published Week 3 "Numbers, time and days": numbers 1–100, What time is it? (o'clock / half past),
+  days of the week. Full pack: 3 lessons, 20 cards, 8 quiz questions (3 listening), 8 speak, 3 questions.
