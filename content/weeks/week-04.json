@@ -1,0 +1,113 @@
+{
+  "week": 4,
+  "title": "My home",
+  "emoji": "🏡",
+  "intro": "Rooms in a home, There is / There are, and in, on, under. Plus a little practice with numbers and time.",
+  "lessons": [
+    {
+      "id": "w4-l1",
+      "level": "A1",
+      "emoji": "🏡",
+      "title": "There is, there are",
+      "intro": "Talk about the rooms in a home. Tap 🔊 and say each sentence.",
+      "phrases": [
+        { "en": "This is my home.", "note": "home = the place where you live." },
+        { "en": "I live in a flat.", "note": "A flat is a home in a big building." },
+        { "en": "There is a kitchen.", "note": "There is + one thing." },
+        { "en": "There is one bathroom.", "note": "one = 1" },
+        { "en": "There are two bedrooms.", "note": "There are + two or more things." },
+        { "en": "There are three windows.", "note": "three = 3" },
+        { "en": "Is there a garden? Yes, there is.", "note": "Ask with \"Is there…?\"" },
+        { "en": "Come in! Welcome to my home.", "note": "Say this to a visitor at the door." }
+      ],
+      "dialogue": [
+        { "who": "Anna", "line": "Hi Tom! Come in. Welcome to my home." },
+        { "who": "Tom", "line": "Thank you! It's nice." },
+        { "who": "Anna", "line": "This is the kitchen. There are two bedrooms." },
+        { "who": "Tom", "line": "Is there a garden?" },
+        { "who": "Anna", "line": "No, there isn't. But there is a big window!" }
+      ],
+      "tip": "One thing: there is. Two or more: there are. There is a bed. There are two beds."
+    },
+    {
+      "id": "w4-l2",
+      "level": "A1",
+      "emoji": "🔑",
+      "title": "In, on, under",
+      "intro": "Where is it? Find things in the home.",
+      "phrases": [
+        { "en": "Where are my keys?", "note": "Ask where something is." },
+        { "en": "The keys are in the bag.", "note": "in = inside 👜" },
+        { "en": "The cat is on the bed.", "note": "on = on top 🛏️" },
+        { "en": "The shoes are under the table.", "note": "under = below ⬇️" },
+        { "en": "The clock is on the wall.", "note": "Remember: clock 🕐 from Week 3." },
+        { "en": "Where is my phone? It's on the chair.", "note": "It's = it is." },
+        { "en": "It's eight o'clock. I'm late!", "note": "Time practice from Week 3." }
+      ],
+      "tip": "Three small words: in 📦, on 🔝, under ⬇️. Use them with \"the\": in the bag, on the bed."
+    }
+  ],
+  "cards": [
+    { "id": "w4-c01", "emoji": "🏡", "word": "home", "meaning": "The place where you live.", "example": "Welcome to my home!" },
+    { "id": "w4-c02", "emoji": "🏢", "word": "flat", "meaning": "A home in a big building.", "example": "Sam lives in a flat." },
+    { "id": "w4-c03", "emoji": "🍳", "word": "kitchen", "meaning": "The room where you cook.", "example": "There is a small kitchen." },
+    { "id": "w4-c04", "emoji": "🛏️", "word": "bedroom", "meaning": "The room where you sleep.", "example": "There are two bedrooms." },
+    { "id": "w4-c05", "emoji": "🛁", "word": "bathroom", "meaning": "The room with a bath or shower.", "example": "There is one bathroom." },
+    { "id": "w4-c06", "emoji": "🛋️", "word": "living room", "meaning": "The room with a sofa and TV.", "example": "Tom is in the living room." },
+    { "id": "w4-c07", "emoji": "🚪", "word": "door", "meaning": "You open it to go in a room.", "example": "Please close the door." },
+    { "id": "w4-c08", "emoji": "🪟", "word": "window", "meaning": "Glass in the wall. You look out.", "example": "There are three windows." },
+    { "id": "w4-c09", "emoji": "🪑", "word": "chair", "meaning": "You sit on it.", "example": "My phone is on the chair." },
+    { "id": "w4-c10", "emoji": "🌳", "word": "garden", "meaning": "Grass and trees next to a home.", "example": "Is there a garden?" },
+    { "id": "w4-c11", "emoji": "🔑", "word": "key", "meaning": "It opens the door.", "example": "Where are my keys?" },
+    { "id": "w4-c12", "emoji": "🐈", "word": "cat", "meaning": "A small animal. It says \"meow\".", "example": "The cat is on the bed." },
+    { "id": "w4-c13", "emoji": "📱", "word": "phone", "meaning": "You call and text with it.", "example": "Where is my phone?" },
+    { "id": "w4-c14", "emoji": "📦", "word": "box", "meaning": "You put things in it.", "example": "The cat is in the box." },
+    { "id": "w4-c15", "emoji": "🚿", "word": "shower", "meaning": "Water comes down. You wash.", "example": "Anna has a shower at seven o'clock." }
+  ],
+  "quiz": [
+    { "q": "Listen. Tap the picture.", "say": "kitchen", "options": ["🛁", "🍳", "🛏️"], "answer": 1, "explain": "🍳 kitchen" },
+    { "q": "Listen. Tap the picture.", "say": "key", "options": ["🔑", "🐈", "🚪"], "answer": 0, "explain": "🔑 key" },
+    { "q": "Listen. What number do you hear?", "say": "thirteen", "options": ["30", "13", "3"], "answer": 1, "explain": "thirteen = 13. thirty = 30." },
+    { "q": "Listen. Tap the clock.", "say": "It's half past four", "options": ["🕓", "🕟", "🕞"], "answer": 1, "explain": "🕟 half past four = 4:30" },
+    { "q": "There ___ two bedrooms.", "options": ["is", "are", "am"], "answer": 1, "explain": "Two or more: there are." },
+    { "q": "There ___ a kitchen.", "options": ["are", "is", "be"], "answer": 1, "explain": "One thing: there is." },
+    { "q": "The shoes are below the table. The shoes are…", "options": ["on the table", "under the table", "in the table"], "answer": 1, "explain": "under = below." },
+    { "q": "Today is Friday. Tomorrow is…", "options": ["Thursday", "Saturday", "Sunday"], "answer": 1, "explain": "Friday, then Saturday." }
+  ],
+  "speak": [
+    { "id": "w4-s1", "text": "This is my home." },
+    { "id": "w4-s2", "text": "There is a kitchen." },
+    { "id": "w4-s3", "text": "There are two bedrooms." },
+    { "id": "w4-s4", "text": "Where are my keys?" },
+    { "id": "w4-s5", "text": "The keys are in the bag." },
+    { "id": "w4-s6", "text": "The cat is on the bed." },
+    { "id": "w4-s7", "text": "It's half past seven." },
+    { "id": "w4-s8", "text": "See you on Saturday!" }
+  ],
+  "questions": [
+    {
+      "id": "w4-q1",
+      "context": "Your home",
+      "q": "Tell me about your home.",
+      "tips": ["Say house or flat.", "Use \"There is…\" and \"There are…\""],
+      "model": "I live in a flat. There are two bedrooms and there is one bathroom.",
+      "useful": ["I live in a…", "There is…", "There are…"]
+    },
+    {
+      "id": "w4-q2",
+      "context": "Where is it?",
+      "q": "Where is your phone?",
+      "tips": ["Use in, on or under.", "Start with \"It's…\" or \"My phone is…\""],
+      "model": "My phone is on the table.",
+      "useful": ["It's in the…", "It's on the…", "It's under the…"]
+    },
+    {
+      "id": "w4-q3",
+      "context": "Time (practice)",
+      "q": "What time is it now?",
+      "tips": ["Look at a clock.", "Use \"o'clock\" or \"half past\"."],
+      "model": "It's half past six.",
+      "useful": ["It's … o'clock.", "It's half past …"]
+    }
+  ]
+}

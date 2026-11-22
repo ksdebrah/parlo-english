@@ -51,3 +51,7 @@ progress. Update the "Progress log" section every week.
 - 2026-11-15: No real progress reports yet (only King's test rows), so followed the roadmap.
   Published Week 3 "Numbers, time and days": numbers 1–100, What time is it? (o'clock / half past),
   days of the week. Full pack: 3 lessons, 20 cards, 8 quiz questions (3 listening), 8 speak, 3 questions.
+- 2026-11-22: First real reports (Mambo). Active 1 day (18 Nov): spelling game 7, Week 3 quiz 8/8,
+  opened speaking. 0 of 3 Week 3 lessons done, 0 cards learned, no difficult words yet. Lessons < half,
+  so published a lighter Week 4 "My home" (2 lessons, 15 cards; there is/are, in/on/under) with
+  Week 3 revision (numbers, time, days) in lessons, quiz and questions.
