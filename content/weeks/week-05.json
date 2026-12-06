@@ -1,0 +1,113 @@
+{
+  "week": 5,
+  "title": "My day",
+  "emoji": "⏰",
+  "intro": "Talk about your day: get up, eat, work, sleep. Plus a little practice with rooms in the home.",
+  "lessons": [
+    {
+      "id": "w5-l1",
+      "level": "A1",
+      "emoji": "⏰",
+      "title": "I get up at seven",
+      "intro": "Things you do every day. Tap 🔊 and say each sentence.",
+      "phrases": [
+        { "en": "I get up at seven o'clock.", "note": "get up = leave your bed in the morning." },
+        { "en": "I have a shower.", "note": "Remember: shower 🚿 from Week 4." },
+        { "en": "I have breakfast in the kitchen.", "note": "breakfast = food in the morning." },
+        { "en": "I go to work at eight.", "note": "work = your job." },
+        { "en": "I have lunch at one o'clock.", "note": "lunch = food in the middle of the day." },
+        { "en": "I cook dinner.", "note": "dinner = food in the evening." },
+        { "en": "I watch TV in the living room.", "note": "living room 🛋️ from Week 4." },
+        { "en": "I go to bed at eleven.", "note": "go to bed = go to sleep at night." }
+      ],
+      "dialogue": [
+        { "who": "Sam", "line": "What time do you get up?" },
+        { "who": "Anna", "line": "I get up at seven o'clock." },
+        { "who": "Sam", "line": "Do you have breakfast?" },
+        { "who": "Anna", "line": "Yes. I have tea and bread in the kitchen." },
+        { "who": "Sam", "line": "Me too!" }
+      ],
+      "tip": "Use \"at\" with time: at seven, at half past eight, at one o'clock."
+    },
+    {
+      "id": "w5-l2",
+      "level": "A1",
+      "emoji": "👩",
+      "title": "He gets up, she works",
+      "intro": "Talk about other people's day. Add -s for he and she.",
+      "phrases": [
+        { "en": "I work. Tom works.", "note": "he / she + s" },
+        { "en": "Tom gets up at six.", "note": "get → gets" },
+        { "en": "Anna reads a book on the sofa.", "note": "read → reads" },
+        { "en": "Sam sleeps in the bedroom.", "note": "sleep → sleeps. bedroom 🛏️ from Week 4." },
+        { "en": "Anna sits on a chair.", "note": "sit → sits. chair 🪑 from Week 4." },
+        { "en": "Tom looks at his phone.", "note": "look → looks. phone 📱 from Week 4." },
+        { "en": "She has dinner at seven.", "note": "have → has (special!)" }
+      ],
+      "tip": "I, you, we, they: work. He, she: works. One small \"s\". And have → has."
+    }
+  ],
+  "cards": [
+    { "id": "w5-c01", "emoji": "⏰", "word": "get up", "meaning": "Leave your bed in the morning.", "example": "I get up at seven o'clock." },
+    { "id": "w5-c02", "emoji": "🥣", "word": "breakfast", "meaning": "Food in the morning.", "example": "Sam has breakfast at eight." },
+    { "id": "w5-c03", "emoji": "🥪", "word": "lunch", "meaning": "Food in the middle of the day.", "example": "We have lunch at one o'clock." },
+    { "id": "w5-c04", "emoji": "🍽️", "word": "dinner", "meaning": "Food in the evening.", "example": "Anna has dinner at seven." },
+    { "id": "w5-c05", "emoji": "💼", "word": "work", "meaning": "Your job. You go there to get money.", "example": "Tom goes to work at eight." },
+    { "id": "w5-c06", "emoji": "😴", "word": "sleep", "meaning": "Close your eyes and rest at night.", "example": "The baby sleeps a lot." },
+    { "id": "w5-c07", "emoji": "🍳", "word": "cook", "meaning": "Make hot food.", "example": "Tom cooks dinner." },
+    { "id": "w5-c08", "emoji": "📺", "word": "watch TV", "meaning": "Look at programmes on TV.", "example": "I watch TV at night." },
+    { "id": "w5-c09", "emoji": "📖", "word": "read", "meaning": "Look at words in a book.", "example": "Anna reads a book." },
+    { "id": "w5-c10", "emoji": "🛌", "word": "go to bed", "meaning": "Go to sleep at night.", "example": "I go to bed at eleven." },
+    { "id": "w5-c11", "emoji": "🚶", "word": "walk", "meaning": "Go on your feet.", "example": "Sam walks to work." },
+    { "id": "w5-c12", "emoji": "🔁", "word": "every day", "meaning": "Monday, Tuesday, Wednesday… all days.", "example": "I drink tea every day." },
+    { "id": "w5-c13", "emoji": "🛋️", "word": "living room", "meaning": "The room with a sofa and TV.", "example": "We watch TV in the living room." },
+    { "id": "w5-c14", "emoji": "📱", "word": "phone", "meaning": "You call and text with it.", "example": "Tom looks at his phone every day." },
+    { "id": "w5-c15", "emoji": "🪑", "word": "chair", "meaning": "You sit on it.", "example": "Anna sits on a chair in the kitchen." }
+  ],
+  "quiz": [
+    { "q": "Listen. Tap the picture.", "say": "breakfast", "options": ["🥣", "🛌", "💼"], "answer": 0, "explain": "🥣 breakfast" },
+    { "q": "Listen. Tap the picture.", "say": "living room", "options": ["🍳", "🛁", "🛋️"], "answer": 2, "explain": "🛋️ living room" },
+    { "q": "Listen. Tap the picture.", "say": "chair", "options": ["🚪", "🪑", "🔑"], "answer": 1, "explain": "🪑 chair" },
+    { "q": "Listen. Tap the picture.", "say": "phone", "options": ["📱", "📺", "📖"], "answer": 0, "explain": "📱 phone" },
+    { "q": "Tom ___ at eight o'clock.", "options": ["work", "works", "working"], "answer": 1, "explain": "He / she + s: Tom works." },
+    { "q": "I ___ up at seven.", "options": ["get", "gets", "am get"], "answer": 0, "explain": "I get up. (He gets up.)" },
+    { "q": "Anna ___ dinner at seven.", "options": ["have", "has", "haves"], "answer": 1, "explain": "have → has for he / she." },
+    { "q": "The phone is below the chair. The phone is…", "options": ["on the chair", "in the chair", "under the chair"], "answer": 2, "explain": "under = below. (Week 4)" }
+  ],
+  "speak": [
+    { "id": "w5-s1", "text": "I get up at seven." },
+    { "id": "w5-s2", "text": "I have breakfast." },
+    { "id": "w5-s3", "text": "I go to work." },
+    { "id": "w5-s4", "text": "Tom works every day." },
+    { "id": "w5-s5", "text": "Anna reads a book." },
+    { "id": "w5-s6", "text": "I watch TV in the living room." },
+    { "id": "w5-s7", "text": "My phone is on the chair." },
+    { "id": "w5-s8", "text": "I go to bed at eleven." }
+  ],
+  "questions": [
+    {
+      "id": "w5-q1",
+      "context": "Your day",
+      "q": "What time do you get up?",
+      "tips": ["Start with \"I get up at…\"", "Use o'clock or half past."],
+      "model": "I get up at seven o'clock.",
+      "useful": ["I get up at…", "… o'clock", "half past …"]
+    },
+    {
+      "id": "w5-q2",
+      "context": "Your day",
+      "q": "What do you do in the evening?",
+      "tips": ["Say two things.", "Use \"I…\" and \"and\"."],
+      "model": "I cook dinner and I watch TV.",
+      "useful": ["I cook dinner.", "I watch TV.", "I read.", "I go to bed at…"]
+    },
+    {
+      "id": "w5-q3",
+      "context": "Your home (practice)",
+      "q": "Where do you watch TV?",
+      "tips": ["Say a room.", "Use \"in the…\""],
+      "model": "I watch TV in the living room.",
+      "useful": ["in the living room", "in the bedroom", "in the kitchen"]
+    }
+  ]
+}

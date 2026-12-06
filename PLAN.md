@@ -55,3 +55,7 @@ progress. Update the "Progress log" section every week.
   opened speaking. 0 of 3 Week 3 lessons done, 0 cards learned, no difficult words yet. Lessons < half,
   so published a lighter Week 4 "My home" (2 lessons, 15 cards; there is/are, in/on/under) with
   Week 3 revision (numbers, time, days) in lessons, quiz and questions.
+- 2026-12-06: Active 1 day this week (30 Nov, on a phone with no name set): spelling game 6, words review 10.
+  Still 0 lessons done (0 of 2 in Week 4), 8 cards learned. Hard words: living room, phone, chair (spelling).
+  Lessons < half again, so published a lighter Week 5 "My day" (2 lessons, 15 cards; present simple, he/she + s)
+  with the 3 hard words recycled and Week 4 revision (rooms, in/on/under).
