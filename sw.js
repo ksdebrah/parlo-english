@@ -1,9 +1,9 @@
 // Offline support. Everything is fetched fresh when online (so updates appear straight away)
 // and falls back to the saved copy when offline.
 // VERSION only needs changing if you want to clear old saved copies.
-const VERSION = "parlo-v3";
+const VERSION = "parlo-v4";
 const SHELL = [
-  "./", "index.html", "css/style.css", "js/app.js", "manifest.webmanifest",
+  "./", "index.html", "css/style.css", "js/app.js", "js/hero-shader.js", "js/vendor/paper-shaders.js", "manifest.webmanifest",
   "icons/icon-192.png", "icons/icon-512.png", "icons/icon-180.png"
 ];
 
