@@ -79,6 +79,10 @@ button{font:inherit;cursor:pointer;color:inherit}
 @keyframes wave{0%,100%{transform:rotate(0)}20%,60%{transform:rotate(18deg)}40%,80%{transform:rotate(-8deg)}}
 .hero{background:var(--blue);color:#fff;border:0;position:relative;overflow:hidden;box-shadow:0 6px 0 var(--blue-d)}
 .hero::after{content:"";position:absolute;width:180px;height:180px;border-radius:50%;background:rgba(255,255,255,.1);right:-50px;top:-60px}
+.hero .hero-shader{position:absolute;inset:0;z-index:0;pointer-events:none;border-radius:inherit;overflow:hidden}
+.hero .hero-shader canvas{width:100%;height:100%;display:block}
+.hero.has-shader::after{display:none}
+.hero > :not(.hero-shader){position:relative;z-index:1}
 .hero .label{color:#C9D2FF}
 .hero .big-emoji{position:absolute;right:16px;top:14px;font-size:3.2rem;z-index:1}
 .hero h2{font-size:1.5rem;padding-right:70px}
